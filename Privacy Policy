@@ -1,0 +1,63 @@
+MineTerm – Privacy Policy
+Last Updated:[31/12/2025]
+
+1. Information We Collect
+MineTerm only collects the minimum data required for functionality:
+
+1.1 Discord Data
+The Bot may temporarily process the following information provided by Discord:
+- User IDs  
+- Server IDs  
+- Channel IDs  
+- Messages or commands sent to the Bot  
+- Permissions and roles (only to verify access)
+
+MineTerm does NOT store message content, except when explicitly required for command execution (e.g., configuration commands). Any such data is discarded immediately after processing.
+
+1.2 AMP / Server Data
+To interact with your AMP instance, MineTerm may process:
+- AMP API credentials or tokens (provided by you)  
+- Server status information (online/offline, CPU/RAM usage, player count)  
+- Server control actions (start/stop/restart, console output, etc.)
+
+MineTerm does NOT store your AMP credentials.
+They are used only in memory for the duration of the command and never logged or transmitted elsewhere.
+
+1.3 Logging
+For debugging and security, MineTerm may store:
+- Error logs  
+- Command usage logs (non-sensitive)  
+- Timestamps  
+
+These logs never include AMP credentials, console output, or private message content.
+
+2. How We Use Your Information
+MineTerm uses collected data solely to:
+- Execute commands requested by users  
+- Communicate with your AMP instance  
+- Provide server monitoring and control features  
+- Maintain bot stability and security  
+
+MineTerm does not:
+- Sell or share data with third parties  
+- Use data for advertising  
+- Track users across servers  
+
+3. Data Storage & Security
+- Minimal data is stored, and only when necessary  
+- Sensitive data (AMP credentials) is **never stored**  
+- Logs are protected and accessible only to the bot owner  
+- You may request deletion of any stored data related to your server  
+
+4. User Responsibilities
+By using MineTerm, you agree that:
+- You have permission to control the AMP instance you connect  
+- You will not use the Bot for malicious or unauthorized access  
+- You will secure your AMP credentials and local server  
+
+5. Children’s Privacy
+MineTerm is not intended for users under 13.  
+No personal information is knowingly collected from children.
+
+6. Changes to This Policy
+This Privacy Policy may be updated at any time. Continued use of the Bot constitutes acceptance of the updated policy.
