@@ -1,0 +1,61 @@
+MineTerm – Terms of Service
+Last Updated:[31/12/2025]
+
+1. Use of the Bot
+You may use MineTerm to monitor and control your locally hosted Minecraft server through AMP. You agree to use the Bot only for lawful purposes and in compliance with Discord’s Terms of Service.
+
+2. Permissions
+By inviting the Bot to your server, you grant it the necessary permissions to:
+- Read and respond to commands  
+- Access channels where it is used  
+- Execute server control actions via AMP (when configured)
+
+You are responsible for ensuring the Bot has appropriate permissions.
+
+3. AMP Integration
+To use MineTerm with AMP:
+- You must provide valid AMP API credentials  
+- You confirm you have authorization to access and control the AMP instance  
+- You accept responsibility for any actions executed through the Bot  
+
+MineTerm is not responsible for:
+- Server downtime  
+- Data loss  
+- Misconfigurations  
+- Unauthorized access caused by insecure credential handling  
+
+4. Prohibited Use
+You may NOT use MineTerm to:
+- Access servers you do not own or control  
+- Perform malicious actions  
+- Automate attacks or unauthorized operations  
+- Bypass security restrictions  
+
+Violation may result in:
+- Bot removal  
+- Blacklisting  
+- Reporting to Discord Trust & Safety  
+
+5. Availability
+MineTerm is provided “as is” with no guarantees of:
+- Uptime  
+- Feature availability  
+- Compatibility with future AMP or Discord updates  
+
+The bot owner may modify, suspend, or discontinue the Bot at any time.
+
+6. Limitation of Liability
+MineTerm and its developer(s) are **not liable** for:
+- Damages resulting from bot usage  
+- Loss of data  
+- Server issues caused by user misconfiguration  
+- Unauthorized access due to user negligence  
+
+Use the Bot at your own risk.
+
+7. Termination
+You may remove the Bot from your server at any time.  
+The developer may remove access or block servers/users at their discretion.
+
+8. Changes to the Terms
+These Terms may be updated at any time. Continued use of the Bot constitutes acceptance of the updated Terms.
